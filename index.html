@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Магазин автозвука</title>
+<link rel="stylesheet" href="style.css">
+<!-- Шрифты -->
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet" />
+</head>
+<body>
+<!-- Шапка -->
+<header class="header">
+  <div class="logo">
+    <img src="logo.png" alt="Логотип" />
+    <span>СТУДИЯ АВТОЗВУКА</span>
+  </div>
+  <nav class="nav">
+    <ul>
+      <li><a href="#">Каталог</a></li>
+      <li><a href="#">Акции</a></li>
+      <li><a href="#">Видео</a></li>
+      <li><a href="#">ТОП BATTLE</a></li>
+      <li><a href="#">Вакансии</a></li>
+      <li><a href="#">Бренды</a></li>
+      <li><a href="#">Магазины</a></li>
+    </ul>
+  </nav>
+  <div class="icons">
+    <a href="#"><img src="https://img.icons8.com/ios/50/000000/search--v1.png" alt="Поиск" /></a>
+    <a href="#"><img src="https://img.icons8.com/ios/50/000000/user-male-circle.png" alt="Профиль" /></a>
+    <a href="#"><img src="https://img.icons8.com/ios/50/000000/shopping-cart.png" alt="Корзина" /></a>
+  </div>
+</header>
+
+<!-- Основной контент -->
+<main>
+
+<!-- Слайдер -->
+<div class="slider" id="apexSlider">
+  <div class="slides" id="slides">
+    <div class="slide"><img src="slide1.webp" alt="Apex 1" /></div>
+    <div class="slide"><img src="slide2.jpg" alt="Apex 2" /></div>
+    <div class="slide"><img src="slide3.jpg" alt="Apex 3" /></div>
+  </div>
+  <div class="prev" onclick="changeSlide(-1)">&#10094;</div>
+  <div class="next" onclick="changeSlide(1)">&#10095;</div>
+</div>
+
+<!-- Товары -->
+<section class="best-offers">
+  <h2 style="text-align:center;">Лучшие предложения</h2>
+  <div style="max-width:1200px; margin:auto;">
+    <div style="display:flex; flex-wrap:wrap; gap:20px; justify-content:center;">
+      <!-- Товары -->
+      <div class="product-card">
+        <img src="/курсач/фото/sab.jpg" />
+        <h3>Machete MF-15S D2 FIGHT</h3>
+        <p>Сабвуферный динамик</p>
+        <div class="price">10 498 руб./шт</div>
+        <a class="btn" href="#">Купить</a>
+      </div>
+
+      <div class="product-card">
+        <img src="/курсач/фото/aura.jpg" />
+        <h3>Автомагнитола VENOM-D641DSP</h3>
+        <p>Процессорный BT/USB/FM ресивер</p>
+        <div class="price">9 990 руб./шт</div>
+        <a class="btn" href="#">Купить</a>
+      </div>
+
+      <div class="product-card">
+        <img src="/курсач/фото/4,120.jpg" height="800px" />
+        <h3>Усилитель Machete MFA-4.120</h3>
+        <p>Усилитель звука 4-канальный</p>
+        <div class="price">8 999 руб./шт</div>
+        <a class="btn" href="#">Купить</a>
+      </div>
+
+      <div class="product-card">
+        <img src="/курсач/фото/61acpro.jpg" />
+        <h3>Apocalypse M61AC PRO</h3>
+        <p>Среднечастотные динамики 16,5 см</p>
+        <div class="price">4 799 руб./шт</div>
+        <a class="btn" href="#">Купить</a>
+      </div>
+
+      <div class="product-card">
+        <img src="/курсач/фото/0ga.jpg" />
+        <h3>Machete MPC-0 GA</h3>
+        <p>Силовой кабель</p>
+        <div class="price">1 900 руб./метр</div>
+        <a class="btn" href="#">Купить</a>
+      </div>
+
+       <div class="product-card">
+        <img src="/курсач/фото/rgb.jpg" />
+        <h3>Светодиодная подсветка</h3>
+        <p>Подсветка салона автомобиля USB, в ноги, RGB</p>
+        <div class="price">799 руб./шт</div>
+        <a class="btn" href="#">Купить</a>
+      </div>
+
+ <div class="product-card">
+        <img src="/курсач/фото/leon.jpg" />
+        <h3>Диск с музыкой</h3>
+        <p>Валерий Леонтьев - Лучшее. 2 CD-R. Редкое Издание!</p>
+        <div class="price">3 599 руб./шт</div>
+        <a class="btn" href="#">Купить</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- О компании -->
+<section class="about">
+  <h2>О компании</h2>
+  <p>В студии вас всегда ждет приятная атмосфера, напитки и лучшие бренды. Здесь можно выбрать всё для автоакустики.</p>
+  <a class="btn" href="#">Подробнее</a>
+</section>
+
+<!-- Отзывы клиентов -->
+<section class="reviews">
+  <h2>Отзывы наших клиентов</h2>
+  <div class="review">
+    <p>Отличный сервис и качественные товары! Очень доволен покупкой.</p>
+    <span>- Иван, Москва</span>
+  </div>
+  <div class="review">
+    <p>Лучшее место для выбора автозвука. Рекомендую друзьям!</p>
+    <span>- Сергей, Смоленск</span>
+  </div>
+</section>
+
+<!-- Адреса и карта -->
+<section class="contacts">
+  <h2>Магазины и контакты</h2>
+  <ul>
+    <li>Интернет магазин, Студии Автозвука Медведь +7 495 128-13-33</li>
+    <li>г. Смоленск, ул. Шевченко, 86 +7 495 128-13-33</li>
+    <li>г. Москва, ул. Тверская, 10 +7 495 123-45-67</li>
+  </ul>
+  <div id="map" class="yandex-map"></div>
+</section>
+
+</main>
+
+<!-- Подвал -->
+<footer>
+  <div>© 2025 Студия автозвука Медведь ИП Юнгеров М.В.</div>
+  <div>ИНН 501209004926 ОГРНИП 31450121780012</div>
+  <div class="social-icons">
+    <a href="#"><img src="https://img.icons8.com/ios/50/ffffff/vk-circled.png" alt="VK" /></a>
+    <a href="#"><img src="https://img.icons8.com/ios/50/ffffff/telegram-app.png" alt="Telegram" /></a>
+    <a href="#"><img src="https://img.icons8.com/ios/50/ffffff/youtube-play.png" alt="YouTube" /></a>
+  </div>
+</footer>
+
+<!-- Скрипты -->
+<script>
+  // Слайдер
+  let slideIdx = 0;
+  const slidesEl = document.getElementById('slides');
+  const totalSlides = slidesEl.children.length;
+  function showSlide(index) {
+    if(index >= totalSlides) index = 0;
+    if(index < 0) index = totalSlides -1;
+    slideIdx = index;
+    slidesEl.style.transform = 'translateX(' + (-100 * slideIdx) + '%)';
+  }
+  function changeSlide(direction) {
+    showSlide(slideIdx + direction);
+  }
+  setInterval(() => { changeSlide(1); }, 5000);
+
+  // Яндекс.Карта
+  function initMap() {
+    ymaps.ready(function () {
+      var map = new ymaps.Map("map", {
+        center: [55.7558, 37.6173],
+        zoom: 12
+      });
+      var placemarks = [
+        {
+          coords: [55.7558, 37.6173],
+          hint: "Магазин Москва",
+          balloon: "Магазин в Москве, ул. Тверская, 10"
+        },
+        {
+          coords: [54.7833, 32.0450],
+          hint: "Магазин Смоленск",
+          balloon: "Магазин в Смоленске, ул. Шевченко, 86"
+        }
+      ];
+      placemarks.forEach(function(item){
+        var placemark = new ymaps.Placemark(item.coords, {
+          hintContent: item.hint,
+          balloonContent: item.balloon
+        });
+        map.geoObjects.add(placemark);
+      });
+    });
+  }
+</script>
+<script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU&onload=initMap"></script>
+</body>
+</html>
